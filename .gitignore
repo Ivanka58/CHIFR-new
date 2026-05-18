@@ -1,0 +1,91 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+
+# =========================
+# Build output
+# =========================
+dist/
+build/
+coverage/
+out-tsc/
+tmp/
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+.vite/
+
+# Generated files
+.generated/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log
+testem.log
+
+# =========================
+# IDEs / Editors
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.idea/
+.project
+.classpath
+.c9/
+.settings/
+*.launch
+*.sublime-workspace
+
+# Cursor
+.cursor/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Cache
+# =========================
+.cache/
+.sass-cache/
+
+# =========================
+# Replit
+# =========================
+.replit
+.replitignore
+.replit-artifact
+artifact.toml
+
+# =========================
+# Misc
+# =========================
+connect.lock
+libpeerconnection.log
+typings/
+
+# =========================
+# Local runtime data
+# =========================
+.local/state/
+.local/share/
